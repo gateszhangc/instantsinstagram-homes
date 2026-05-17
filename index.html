@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introducing Instants – Share in the Moment on Instagram | About Instagram</title>
+  <meta name="description" content="On May 13, Instagram is launching Instants, a new way to share in the moment – with spontaneous, unfiltered photos – with friends. Instants are ephemeral to viewers, but are saved in your archive for up to a year and can be reshared as a recap to Stories.">
+  <meta name="keywords" content="Instagram, Instants, sharing, photos, ephemeral, moments, camera, social media, close friends">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://instantsinstagram.com/">
+  <meta property="og:title" content="Introducing Instants – Share in the Moment on Instagram">
+  <meta property="og:description" content="A new way to share spontaneous, unfiltered photos with friends. Instants are ephemeral to viewers, saved in your archive for up to a year.">
+  <meta property="og:image" content="/og-image.svg">
+  <meta property="og:url" content="https://instantsinstagram.com/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Introducing Instants – Share in the Moment on Instagram">
+  <meta name="twitter:description" content="A new way to share spontaneous, unfiltered photos with friends.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0a;
+      --surface: #111111;
+      --border: #222222;
+      --text: #f5f5f5;
+      --text-secondary: #888888;
+      --text-tertiary: #555555;
+      --gradient: linear-gradient(135deg, #833AB4, #FD1D1D, #F77737);
+      --gradient-bg: linear-gradient(135deg, rgba(131,58,180,0.08), rgba(253,29,29,0.05), rgba(247,119,55,0.08));
+      --max-width: 1120px;
+      --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+
+    /* Header / Navigation */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-logo svg { display: block; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      background: var(--gradient);
+      transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* Hero */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding: 120px 0 80px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--gradient-bg);
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    }
+    .hero-content {
+      position: relative;
+      text-align: center;
+      max-width: 720px;
+    }
+    .hero-tag {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 100px;
+      background: rgba(253,29,29,0.1);
+      border: 1px solid rgba(253,29,29,0.2);
+      font-size: 13px;
+      font-weight: 600;
+      color: #FD1D1D;
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 80px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+    .hero h1 .highlight {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p {
+      font-size: clamp(18px, 2.5vw, 22px);
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.7;
+    }
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 100px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      background: var(--gradient);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); opacity: 0.9; }
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      margin-top: 60px;
+      flex-wrap: wrap;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat-value {
+      font-size: 28px;
+      font-weight: 700;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-stat-label {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* Sections */
+    section { padding: 100px 0; }
+    .section-label {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #FD1D1D;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+    .section-subtitle {
+      font-size: 18px;
+      color: var(--text-secondary);
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    /* How It Works */
+    #how-it-works {
+      border-top: 1px solid var(--border);
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 60px;
+    }
+    .step {
+      padding: 32px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s;
+      position: relative;
+    }
+    .step:hover { border-color: rgba(253,29,29,0.3); }
+    .step-number {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-size: 48px;
+      font-weight: 900;
+      color: rgba(253,29,29,0.08);
+      line-height: 1;
+    }
+    .step-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      background: rgba(253,29,29,0.1);
+    }
+    .step h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .step p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* Features */
+    #features {
+      border-top: 1px solid var(--border);
+      background: var(--gradient-bg);
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 60px;
+    }
+    .feature-card {
+      padding: 28px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+    .feature-card:hover { border-color: rgba(253,29,29,0.3); }
+    .feature-card h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .feature-card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* Safety */
+    #safety {
+      border-top: 1px solid var(--border);
+    }
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 60px;
+    }
+    .safety-item {
+      padding: 24px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .safety-item h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .safety-item p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* CTA */
+    #cta {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 120px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    #cta .cta-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, rgba(253,29,29,0.06) 0%, transparent 70%);
+    }
+    #cta .container { position: relative; }
+    #cta h2 {
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      margin-bottom: 16px;
+    }
+    #cta p {
+      font-size: 18px;
+      color: var(--text-secondary);
+      max-width: 500px;
+      margin: 0 auto 40px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 48px 0;
+    }
+    footer .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    footer .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    footer .footer-links a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      transition: color 0.2s;
+    }
+    footer .footer-links a:hover { color: var(--text); }
+    footer .footer-copy {
+      font-size: 13px;
+      color: var(--text-tertiary);
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero { min-height: 80vh; padding: 100px 0 60px; }
+      .hero-stats { gap: 32px; }
+      .steps, .features-grid, .safety-grid { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+      #cta { padding: 80px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="container">
+    <a href="/" class="nav-logo">
+      <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="navGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stopColor="#833AB4"/>
+            <stop offset="50%" stopColor="#FD1D1D"/>
+            <stop offset="100%" stopColor="#F77737"/>
+          </linearGradient>
+        </defs>
+        <circle cx="16" cy="16" r="11" stroke="url(#navGrad)" strokeWidth="2" fill="none"/>
+        <circle cx="16" cy="16" r="4" stroke="url(#navGrad)" strokeWidth="1.5" fill="none"/>
+        <line x1="16" y1="5" x2="16" y2="9" stroke="url(#navGrad)" strokeWidth="1.5" strokeLinecap="round"/>
+        <line x1="16" y1="23" x2="16" y2="27" stroke="url(#navGrad)" strokeWidth="1.5" strokeLinecap="round"/>
+        <line x1="5" y1="16" x2="9" y2="16" stroke="url(#navGrad)" strokeWidth="1.5" strokeLinecap="round"/>
+        <line x1="23" y1="16" x2="27" y2="16" stroke="url(#navGrad)" strokeWidth="1.5" strokeLinecap="round"/>
+        <path d="M27 11 L29 7 L31 11 L29 9 Z" fill="url(#navGrad)"/>
+        <text x="38" y="22" fontFamily="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" fontSize="18" fontWeight="700" fill="white">Instants</text>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#safety">Safety</a></li>
+      <li><a href="https://mirofish.my/" class="nav-cta">Get Started</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container hero-content">
+    <span class="hero-tag">Now Available Globally</span>
+    <h1>Share in the<br><span class="highlight">Moment</span></h1>
+    <p>
+      Introducing Instants — a new way to share spontaneous, unfiltered photos with friends.
+      No edits, no pressure, just life as it happens.
+    </p>
+    <div class="hero-buttons">
+      <a href="https://mirofish.my/" class="btn-primary">
+        Get Started
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M6 4L10 8L6 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-value">1B+</div>
+        <div class="hero-stat-label">Users</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">190+</div>
+        <div class="hero-stat-label">Countries</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">24h</div>
+        <div class="hero-stat-label">Ephemeral</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section id="how-it-works">
+  <div class="container">
+    <span class="section-label">How It Works</span>
+    <h2 class="section-title">Share Instantly,<br>Disappear Naturally</h2>
+    <p class="section-subtitle">Instants live in your inbox. Tap the camera, share a photo, and it disappears after your friends view it. Simple.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="step-number">01</span>
+        <div class="step-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FD1D1D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="2" y="6" width="20" height="14" rx="3"/>
+            <circle cx="12" cy="13" r="4"/>
+            <path d="M17 6V4a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v2"/>
+          </svg>
+        </div>
+        <h3>Open Your Inbox</h3>
+        <p>Go to your Instagram inbox and tap the mini stack of photos at the bottom right corner to open Instants.</p>
+      </div>
+      <div class="step">
+        <span class="step-number">02</span>
+        <div class="step-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FD1D1D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+        </div>
+        <h3>Snap & Share</h3>
+        <p>Capture a photo, add a caption, and choose who to share with — Close Friends or mutuals you follow back.</p>
+      </div>
+      <div class="step">
+        <span class="step-number">03</span>
+        <div class="step-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FD1D1D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/>
+            <line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+        </div>
+        <h3>Friends React</h3>
+        <p>Your friends can react and reply. Replies go straight to DMs. The instant disappears after viewed or within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="features">
+  <div class="container">
+    <span class="section-label">Features</span>
+    <h2 class="section-title">More Ways to Use Instants</h2>
+    <p class="section-subtitle">Built-in tools that give you control over your shared moments, from archiving to undoing a post.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>Private Archive</h3>
+        <p>Your shared instants are saved in a private archive. Only you can see it — access it from the top right corner of instants.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Recap to Stories</h3>
+        <p>Compile your instants from the archive into a recap and share it to Stories for all of your followers. Just tap "Create recap."</p>
+      </div>
+      <div class="feature-card">
+        <h3>Undo Sharing</h3>
+        <p>Accidentally shared an instant? Tap the undo button before friends see it. You can also delete from archive to unshare.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Snooze Instants</h3>
+        <p>Hold down the stack of instants by your inbox and swipe right to temporarily stop seeing them. Swipe left to bring them back.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Standalone App</h3>
+        <p>A dedicated Instants app for iOS and Android gives you quicker camera access. Log in with your existing Instagram account.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Cross-Platform</h3>
+        <p>Instants shared on the standalone app show up for friends on Instagram and vice versa. Seamless sharing across platforms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Safety -->
+<section id="safety">
+  <div class="container">
+    <span class="section-label">Safety & Privacy</span>
+    <h2 class="section-title">Built With Safety<br>at the Core</h2>
+    <p class="section-subtitle">All Instagram safety and privacy protections apply to Instants — whether you're on Instagram or the standalone app. No separate setup needed.</p>
+    <div class="safety-grid">
+      <div class="safety-item">
+        <h3>No Screenshots</h3>
+        <p>Instants can't be screenshot or screen recorded, keeping your shared moments truly ephemeral and private.</p>
+      </div>
+      <div class="safety-item">
+        <h3>Teen Accounts</h3>
+        <p>Instants is automatically integrated with Teen Accounts and parental supervision. If a parent supervises their teen on Instagram, it extends to Instants.</p>
+      </div>
+      <div class="safety-item">
+        <h3>Sleep Mode</h3>
+        <p>Notifications are muted and access is restricted by default between 10 PM and 7 AM for teens.</p>
+      </div>
+      <div class="safety-item">
+        <h3>Shared Time Limits</h3>
+        <p>Time spent on Instants counts toward a teen's daily time limit on Instagram.</p>
+      </div>
+      <div class="safety-item">
+        <h3>In-App Controls</h3>
+        <p>Block, mute, and restrict all apply to instants. You control who can send you instants.</p>
+      </div>
+      <div class="safety-item">
+        <h3>Community Standards</h3>
+        <p>Instagram's Community Standards apply to Instants. We use technology to find and remove content that breaks these rules.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="container">
+    <h2>Ready to Share<br>in the Moment?</h2>
+    <p>Join the community sharing life as it happens. No edits, no pressure — just you and your friends.</p>
+    <a href="https://mirofish.my/" class="btn-primary">
+      Get Started Now
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M6 4L10 8L6 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+      </svg>
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#safety">Safety</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </div>
+    <div class="footer-copy">&copy; 2026 Instants. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

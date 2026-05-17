@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="favGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stopColor="#833AB4"/>
+      <stop offset="50%" stopColor="#FD1D1D"/>
+      <stop offset="100%" stopColor="#F77737"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="24" stroke="url(#favGrad)" strokeWidth="3" fill="none"/>
+  <circle cx="32" cy="32" r="9" stroke="url(#favGrad)" strokeWidth="2.5" fill="none"/>
+  <line x1="32" y1="8" x2="32" y2="17" stroke="url(#favGrad)" strokeWidth="2.5" strokeLinecap="round"/>
+  <line x1="32" y1="47" x2="32" y2="56" stroke="url(#favGrad)" strokeWidth="2.5" strokeLinecap="round"/>
+  <line x1="8" y1="32" x2="17" y2="32" stroke="url(#favGrad)" strokeWidth="2.5" strokeLinecap="round"/>
+  <line x1="47" y1="32" x2="56" y2="32" stroke="url(#favGrad)" strokeWidth="2.5" strokeLinecap="round"/>
+  <path d="M48 18 L52 10 L56 18 L52 14 Z" fill="url(#favGrad)"/>
+</svg>
